@@ -1,21 +1,17 @@
-# Welcome to LocalGhost Wiki
+# Welcome to LocalGhost Wiki 👻
 
-LocalGhost is a privacy-first, offline AI terminal assistant for Linux.
+**LocalGhost** is a privacy-first, offline AI terminal assistant designed for Linux users who value sovereignty and minimal bloat. It translates natural language queries into safe, accurate shell commands using local LLMs.
 
-## Documentation
+> "Your terminal, your AI, your data."
+
+## Quick Navigation
 
 ### 🚀 Getting Started
-- **[Installation Guide](Installation)** — Detailed setup for Arch, NixOS, Debian, and more.
-- **[First Steps](First-Steps)** — How to configure Ollama and run your first query.
+- **[[Installation Guide]]** — From Quick Setup to Expert Mode & NixOS Zero-Install.
+- **[[Environment & Features]]** — Learn about alias detection (`find`→`fd`) and command history.
 
-### 🧠 Features
-- **[Environment Profiling](Environment-Profiling)** — How LocalGhost detects aliases (`find`→`fd`) and hardware.
-- **[Command History](Command-History)** — Managing local history and TTL settings.
-- **[Safety Filter](Safety-Filter)** — Understanding the regex-based security layer.
-
-### 🔧 Advanced
-- **[Configuration](Configuration)** — Environment variables and customization.
-- **[Troubleshooting](Troubleshooting)** — Common issues and fixes.
+### 🛡️ Core Philosophy
+- **[[Safety & Privacy]]** — How the regex filter works and data handling policy.
 
 ---
-*Back to [Main Repository](https://github.com/xmrah/localghost)*
+*Main Repository: [xmrah/localghost](https://github.com/xmrah/localghost)*
